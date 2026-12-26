@@ -148,7 +148,7 @@ Open `Smartcart_customers.ipynb` and run the notebook cells.
 
 B.Tech – Computer Science Engineering (AI)
 
-GitHub: [YOUR-GITHUB-USERNAME](https://github.com/YOUR-GITHUB-USERNAME)
+GitHub: [YOUR-GITHUB-USERNAME](https://github.com/muskanrana100)
 
 ---
 
